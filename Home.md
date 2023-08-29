@@ -2,7 +2,7 @@
 
 ***
 
-## Team Memebers and Roles:  
+## Team Members and Roles:  
 Haijie: Full-stack Developer  
 Avin: Tech Lead  
 Faith: Front-end Developer  
